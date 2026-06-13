@@ -1,0 +1,16 @@
+body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+header { background: #2c3e50; color: #fff; padding: 1rem 5%; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav ul { list-style: none; display: flex; gap: 25px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+
+.hero { 
+    height: 50vh; 
+    background: #3498db; 
+    display: flex; flex-direction: column; 
+    justify-content: center; align-items: center;
+    color: white; text-align: center;
+}
+.hero button { padding: 10px 25px; cursor: pointer; border: none; background: #e74c3c; color: white; font-weight: bold; }
+
+.info { padding: 40px 10%; text-align: center; }
